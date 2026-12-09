@@ -1,6 +1,6 @@
 ---
 name: monthly-summary
-description: Write a summary of one month of a website in LYNK ANALYTICS, with visits and the change from the previous month, traffic sources by channel, top pages, goals, funnels and the heatmap of the most clicked page. Use when the user asks for a monthly summary or report of a website in LYNK ANALYTICS, or how such a website did in a given month. Arguments: the website and the month.
+description: Write a summary of one month of a website in LYNK ANALYTICS, with visits and the change from the previous month, traffic sources by channel, top pages, goals, funnels and the heatmap of the most clicked page. Use when the user asks for a monthly summary or report of a website in LYNK ANALYTICS, or how such a website did in a given month. It takes the website and the month as arguments.
 ---
 
 # Monthly summary of a website

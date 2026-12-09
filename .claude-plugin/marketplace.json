@@ -1,0 +1,16 @@
+{
+  "name": "lynk-analytics",
+  "description": "LYNK ANALYTICS plugin for Claude Code, by LYNK GROUP S.R.L.",
+  "owner": {
+    "name": "LYNK GROUP S.R.L.",
+    "email": "help@lynk.group",
+    "url": "https://lynk.group/"
+  },
+  "plugins": [
+    {
+      "name": "lynk-analytics",
+      "source": "./",
+      "description": "Read and explain the analytics of the websites in your LYNK ANALYTICS dashboard."
+    }
+  ]
+}
