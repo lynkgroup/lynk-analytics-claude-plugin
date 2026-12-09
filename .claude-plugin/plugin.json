@@ -1,0 +1,24 @@
+{
+  "name": "lynk-analytics",
+  "displayName": "LYNK ANALYTICS",
+  "version": "1.0.0",
+  "description": "Read and explain the analytics of the websites in your LYNK ANALYTICS dashboard: visits, traffic sources, pages, goals, funnels, real-time activity and heatmaps, with monthly summaries and page reviews.",
+  "author": {
+    "name": "LYNK GROUP S.R.L.",
+    "email": "help@lynk.group",
+    "url": "https://lynk.group/"
+  },
+  "homepage": "https://analytics.lynk.group/legal/mcp/support.html",
+  "privacyPolicyUrl": "https://analytics.lynk.group/legal/mcp/privacy.html",
+  "termsOfServiceUrl": "https://analytics.lynk.group/legal/mcp/terms.html",
+  "supportUrl": "https://analytics.lynk.group/legal/mcp/support.html",
+  "repository": "https://github.com/lynkgroup/lynk-analytics-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "analytics",
+    "web analytics",
+    "heatmap",
+    "funnel",
+    "lynk"
+  ]
+}
